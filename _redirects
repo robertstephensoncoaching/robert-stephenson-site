@@ -7,3 +7,8 @@
 /team-coaching_1 /team-coaching 301
 /questions_1.html /questions 301
 /questions_1 /questions 301
+
+# Narrative is the approach within coaching, not a separate package.
+/narrative-coaching /coaching 301
+/narrative-coaching/ /coaching 301
+/proposed-indexing-fixes/* / 301
